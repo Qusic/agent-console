@@ -12,16 +12,16 @@ changed without your confirmation. Each link has the form
 
 | Action | Required | Optional | Opens |
 | --- | --- | --- | --- |
-| `open-host` | `host` | — | Host |
+| `open-host` | `host` | — | Host settings |
 | `open-session` | `host`, `session` | — | Session |
-| `open-terminal` | `host`, `terminal` | — | Terminal |
-| `open-files` | `host` | `path` | File browser |
+| `open-terminal` | `host`, `session`, `terminal` | — | Terminal |
+| `open-files` | `host`, `session` | `path` | File browser |
 | `new-session` | `host` | `provider`, `cwd` | New Session form |
-| `new-terminal` | `host` | `cwd` | New Terminal form |
 | `add-host` | — | `url`, `name` | Add Host form |
 
 - `host`: the ID of a host saved on this device.
-- `session`, `terminal`: a URI assigned by the host.
+- `session`, `terminal`: a URI assigned by the host. Terminal and file links open within
+  that session.
 - `path`, `cwd`: an absolute directory on the host, such as `/Users/me/project`,
   `C:/Users/me/project`, or a `file://` URI.
 - `provider`: an agent's provider ID, shown after its name in **New Session**.
@@ -36,7 +36,7 @@ agent-console://new-session?host=<host-id>&cwd=/Users/me/My%20Project
 ```
 
 :::tip
-To get IDs and URIs, touch and hold a session, terminal, folder, or a host in
+To get IDs and URIs, touch and hold a session, terminal, or folder, or a host in
 **Settings**, then choose **Copy Link**. Host IDs are created on each device, so a copied
 link works only on that device.
 :::

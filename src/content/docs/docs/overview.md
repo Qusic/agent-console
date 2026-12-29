@@ -39,8 +39,8 @@ From Agent Console, you can:
 - answer questions and approve actions;
 - review diffs, browse files, and make edits;
 - open terminals exposed by the host;
-- move between hosts and synchronized sessions;
+- follow sessions from all your hosts in one list;
 - receive [notifications](../webhooks-and-notifications/) from supported hosts, if you opt in;
-- open hosts, sessions, and folders with [deep links](../deep-links/).
+- open sessions, terminals, and folders with [deep links](../deep-links/).
 
 The exact agents, models, and tools available depend on the host implementation.

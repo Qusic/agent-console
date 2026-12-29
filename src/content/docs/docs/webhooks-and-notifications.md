@@ -12,11 +12,11 @@ push notifications and does not offer custom destinations.
 
 ## Turn on notifications
 
-With a supported host connected, tap **Enable notifications** on its page or go to
-**Settings → Hosts → [host] → Notifications**. Agree to share this device's push token and
-our relay URL with that host, then allow iOS notifications if prompted. Consent is per
-host; iOS permission is app-wide. If the option is missing, the connected host does not
-advertise webhook support.
+When a supported host first connects, Agent Console asks whether to allow notifications
+from it. Agree to share this device's push token and our relay URL with that host, then
+allow iOS notifications if prompted. To change this later, turn **Notifications** on or off
+in **Settings → Hosts → [host]**. Consent is per host; iOS permission is app-wide. If the
+option is missing, the connected host does not advertise webhook support.
 
 The host chooses which events to report and what preview to provide. It must be running
 and able to reach the relay; delivery is not guaranteed. Check its documentation for
