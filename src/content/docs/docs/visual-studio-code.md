@@ -37,6 +37,10 @@ This binds the host to all network interfaces. The host uses a connection token 
 you explicitly disable that behavior. It prints a WebSocket URL containing the token.
 Use `--help` to choose a specific interface or port instead.
 
+By default, the host uses a new port each time it starts, so a saved URL stops working after
+a restart. To avoid this, set a fixed `--port` and `--connection-token-file`, or use a
+[cloud tunnel](#cloud-tunnel).
+
 In Agent Console:
 
 1. Open **Add Host**.
