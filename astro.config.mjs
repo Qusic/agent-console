@@ -32,6 +32,10 @@ export default defineConfig({
 					tag: 'meta',
 					attrs: { property: 'og:image', content: 'https://qusic.github.io/agent-console/og.png' },
 				},
+				{
+					tag: 'meta',
+					attrs: { name: 'apple-itunes-app', content: 'app-id=6786123190' },
+				},
 			],
 		}),
 	],

@@ -17,6 +17,19 @@ const description =
 const appStore = 'https://apps.apple.com/app/id6786123190';
 const testFlight = 'https://testflight.apple.com/join/1ECkukpF';
 
+const structuredData = {
+	'@context': 'https://schema.org',
+	'@type': 'MobileApplication',
+	name: 'Agent Console',
+	operatingSystem: 'iOS, iPadOS',
+	applicationCategory: 'DeveloperApplication',
+	url: canonical,
+	downloadUrl: appStore,
+	installUrl: appStore,
+	image: ogImage,
+	description,
+};
+
 const primaryFeatures = [
 	{
 		title: 'Chat',
@@ -49,6 +62,7 @@ const footerLinks = [
 		<link rel="canonical" href={canonical} />
 		<link rel="icon" type="image/png" href={`${base}/favicon.png`} />
 		<meta name="color-scheme" content="dark" />
+		<meta name="apple-itunes-app" content="app-id=6786123190" />
 
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="Agent Console" />
@@ -57,6 +71,7 @@ const footerLinks = [
 		<meta property="og:url" content={canonical} />
 		<meta property="og:image" content={ogImage} />
 		<meta name="twitter:card" content="summary_large_image" />
+		<script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 	</head>
 
 	<body>

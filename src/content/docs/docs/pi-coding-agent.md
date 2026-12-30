@@ -1,6 +1,6 @@
 ---
 title: Pi Coding Agent
-description: Connect Agent Console to the Pi coding agent directly or through Microsoft Dev Tunnels.
+description: Run pi-ahp to connect Agent Console to the Pi coding agent directly or through Microsoft Dev Tunnels.
 sidebar:
   order: 4
 ---

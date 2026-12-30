@@ -1,6 +1,6 @@
 ---
 title: VS Code Agent Host
-description: Start VS Code Agent Host and connect Agent Console directly or through Microsoft Dev Tunnels.
+description: Run VS Code Agent Host to use GitHub Copilot, Claude, and other agents from Agent Console, directly or through Microsoft Dev Tunnels.
 sidebar:
   order: 5
 ---
